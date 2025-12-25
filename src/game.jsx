@@ -60,11 +60,11 @@ export default function Game({ setGame }) {
         setTid(null);
         setRestart({});
     }
-    if (score == 1) clearInterval(tId);
+    if (score == 5) clearInterval(tId);
 
     return (
         <>
-            {score == 1 &&
+            {score == 5 &&
                 <div className="window">
                     <h2>good job you finished in {time} Seconds </h2>
                     <button onClick={handleReset} className='button'>Restart Game</button>
