@@ -1,0 +1,114 @@
+.app {
+  background-color: bisque;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.welcome-text {
+  padding: 50px;
+}
+
+.button {
+  border: none;
+  padding: 10px 12px;
+  font-size: 2rem;
+  background-color: tomato;
+  color: wheat;
+  border-radius: 15px;
+  cursor: pointer;
+  display: block;
+}
+
+.objects-list {
+  border: 3px solid tomato;
+  padding: 4px 20px;
+  display: flex;
+  width: 280px;
+  gap: 10px;
+}
+
+img {
+  cursor: pointer;
+}
+
+.board {
+  width: min(500px, 99vw);
+  border: 5px solid tomato;
+  padding: 10px;
+}
+
+.shake {
+  animation: shake 1s linear;
+}
+
+.fall {
+  animation: fall 2s linear forwards;
+}
+
+
+@keyframes fall {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(200px);
+  }
+
+}
+
+@keyframes shake {
+  0% {
+    transform: translateX(10%);
+  }
+
+  20% {
+    transform: translateX(-10%);
+  }
+
+  40% {
+    transform: translateX(5%);
+  }
+
+  60% {
+    transform: translateX(-5%);
+  }
+
+  80% {
+    transform: translateX(2%);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+
+}
+
+.hide {
+  opacity: 0;
+
+}
+
+.window {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(8, 8, 8, 0.515);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 200px;
+}
+
+.window h2 {
+  background-color: tomato;
+  color: wheat;
+  padding: 5px;
+  margin-bottom: 10px;
+}
